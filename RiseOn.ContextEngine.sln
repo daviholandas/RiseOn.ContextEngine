@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RIseOn.ContextEngine.Cli", "src\RIseOn.ContextEngine.Cli\RIseOn.ContextEngine.Cli.csproj", "{9E0FB80E-457E-4E4B-9192-14524E7138EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RiseOn.ContextEngine.MCP.AppHost", "src\RiseOn.ContextEngine.MCP\RiseOn.ContextEngine.MCP.AppHost\RiseOn.ContextEngine.MCP.AppHost.csproj", "{1F68B68D-0C3A-49D4-BD09-34B6C5A08E4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RiseOn.ContextEngine.MCP.ServiceDefaults", "src\RiseOn.ContextEngine.MCP\RiseOn.ContextEngine.MCP.ServiceDefaults\RiseOn.ContextEngine.MCP.ServiceDefaults.csproj", "{90B257D8-A325-4F2B-9F4E-38901F24B9E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E0FB80E-457E-4E4B-9192-14524E7138EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E0FB80E-457E-4E4B-9192-14524E7138EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E0FB80E-457E-4E4B-9192-14524E7138EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E0FB80E-457E-4E4B-9192-14524E7138EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F68B68D-0C3A-49D4-BD09-34B6C5A08E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F68B68D-0C3A-49D4-BD09-34B6C5A08E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F68B68D-0C3A-49D4-BD09-34B6C5A08E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F68B68D-0C3A-49D4-BD09-34B6C5A08E4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90B257D8-A325-4F2B-9F4E-38901F24B9E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90B257D8-A325-4F2B-9F4E-38901F24B9E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90B257D8-A325-4F2B-9F4E-38901F24B9E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90B257D8-A325-4F2B-9F4E-38901F24B9E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
